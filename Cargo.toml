@@ -1,0 +1,32 @@
+[package]
+name = "sigmaos-blkpr"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["SigmaOS Contributors"]
+description = "blkpr(8)-compatible persistent-reservation ioctl tool (util-linux port)"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-blkpr"
+license = "GPL-3.0-or-later"
+keywords = ["sigmaos", "os", "blkpr", "scsi"]
+categories = ["os"]
+publish = false
+
+[lib]
+name = "sigmaos_blkpr"
+path = "src/lib.rs"
+crate-type = ["rlib"]
+
+[[bin]]
+name = "sigmaos-blkpr"
+path = "src/main.rs"
+
+[dependencies]
+libc = "0.2"
+
+[features]
+default = []
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1

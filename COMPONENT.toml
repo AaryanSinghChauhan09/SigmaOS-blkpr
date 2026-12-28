@@ -1,0 +1,12 @@
+[component]
+name = "sigmaos-blkpr"
+description = "blkpr(8)-compatible persistent-reservation ioctl tool"
+version = "0.1.0"
+license = "GPL-3.0-or-later"
+
+[contract]
+provides = ["sigmaos-blkpr", "blkpr", "scsi-persistent-reservations"]
+depends_on = []
+
+[maturity]
+level = "stable"
