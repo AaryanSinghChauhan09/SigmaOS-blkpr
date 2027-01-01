@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: blkpr(8)-compatible persistent-reservation ioctl tool (util-linux port)
- blkpr(8)-compatible persistent-reservation ioctl tool (util-linux port)
+ SigmaOS component: blkpr(8)-compatible persistent-reservation ioctl tool (util-linux port)
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
