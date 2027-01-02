@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [blkpr_Wiki](blkpr_Wiki.md) — SigmaOS-blkpr Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-blkpr — Development Plan
 
 ## Fleet
 
